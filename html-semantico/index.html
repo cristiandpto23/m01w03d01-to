@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Página web personal de Juan Pérez - Desarrollador web y diseñador" />
+        <meta name="keywords" content="desarrollador web, diseño, proyectos, portafolio" />
+        <meta name="author" content="Juan Pérez" />
+        <title>Mi Página Personal - Juan Pérez</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                color: #333;
+            }
+            header {
+                background: #35424a;
+                color: white;
+                padding: 1rem;
+            }
+            header h1 {
+                text-align: center;
+            }
+            nav ul {
+                list-style: none;
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                margin-top: 1rem;
+            }
+            nav ul li {
+                margin: 0.5rem 1rem;
+            }
+            nav ul li a {
+                color: white;
+                text-decoration: none;
+            }
+            nav ul li a:hover {
+                color: #e8491d;
+            }
+            section {
+                padding: 2rem;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+            section h2 {
+                margin-bottom: 1rem;
+                color: #35424a;
+            }
+            .galeria {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 1.5rem;
+            }
+            .proyecto {
+                border: 1px solid #ddd;
+                padding: 1rem;
+                border-radius: 5px;
+            }
+            .proyecto h3 {
+                margin-bottom: 0.5rem;
+            }
+            form {
+                max-width: 600px;
+            }
+            .form-group {
+                margin-bottom: 1rem;
+            }
+            label {
+                display: block;
+                margin-bottom: 0.3rem;
+            }
+            input,
+            textarea {
+                width: 100%;
+                padding: 0.5rem;
+                border: 1px solid #ddd;
+                border-radius: 3px;
+            }
+            button {
+                background: #35424a;
+                color: white;
+                padding: 0.7rem 2rem;
+                border: none;
+                border-radius: 3px;
+                cursor: pointer;
+            }
+            button:hover {
+                background: #e8491d;
+            }
+            footer {
+                background: #35424a;
+                color: white;
+                text-align: center;
+                padding: 1rem;
+                margin-top: 2rem;
+            }
+            @media (max-width: 768px) {
+                nav ul {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                section {
+                    padding: 1rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Juan Pérez</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="sobre-mi">
+                <h2>Sobre mí</h2>
+                <p>Hola, soy Juan Pérez, un desarrollador web apasionado por crear experiencias digitales increíbles. Tengo experiencia en HTML, CSS y JavaScript, y me encanta aprender nuevas tecnologías.</p>
+                <p>Estudio desarrollo web y siempre estoy buscando nuevos desafíos que me permitan crecer profesionalmente.</p>
+            </section>
+
+            <section id="proyectos">
+                <h2>Mis Proyectos</h2>
+                <div class="galeria">
+                    <article class="proyecto">
+                        <h3>Proyecto 1</h3>
+                        <p>Una página web corporativa para una empresa local. Incluye diseño responsive y formularios de contacto.</p>
+                    </article>
+                    <article class="proyecto">
+                        <h3>Proyecto 2</h3>
+                        <p>Aplicación web de lista de tareas con JavaScript. Permite agregar, editar y eliminar tareas.</p>
+                    </article>
+                    <article class="proyecto">
+                        <h3>Proyecto 3</h3>
+                        <p>Portfolio personal con galería de imágenes y animaciones CSS. Diseño moderno y atractivo.</p>
+                    </article>
+                    <article class="proyecto">
+                        <h3>Proyecto 4</h3>
+                        <p>Landing page para un producto digital. Optimizada para conversión y SEO.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contacto">
+                <h2>Contacto</h2>
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="asunto">Asunto:</label>
+                        <input type="text" id="asunto" name="asunto" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit">Enviar</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Juan Pérez. Todos los derechos reservados.</p>
+        </footer>
+    </body>
+</html>
